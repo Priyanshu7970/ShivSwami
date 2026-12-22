@@ -1,6 +1,6 @@
 import React from "react";
 import { NAV_LINKS } from "../data";
-import { PariLogo } from "./PariLogo";
+import {  ShivSwamiLogo } from "./ShivSwamiLogo";
 
 export const Footer: React.FC = () => {
   const year = new Date().getFullYear();
@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
               href="#home"
               className="inline-flex items-center rounded-xl bg-white/95 px-4 py-2.5 shadow-sm ring-1 ring-white/20 transition hover:bg-white"
             >
-              <PariLogo className="h-9 w-auto" />
+              <ShivSwamiLogo className="h-9 w-auto" />
             </a>
 
             <p className="max-w-sm text-sm leading-relaxed text-slate-400">
@@ -64,7 +64,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom bar */}
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {year} Pari RO Purifier. All rights reserved.</p>
+          <p>© {year} Shiv Swami RO Purifier. All rights reserved.</p>
           <p className="text-slate-500">RO Systems · AMC · Water Softeners</p>
         </div>
       </div>

@@ -21,14 +21,14 @@ export const TdsCheckerSection: React.FC<TdsCheckerSectionProps> = ({ onBookWith
       return {
         status: "High Borewell TDS",
         badgeClass: "bg-amber-100 text-amber-800",
-        recommendation: "Pari Aqua Pro 12L RO+UV+UF+Mineralizer",
+        recommendation: "Shiv Swami Aqua Pro 12L RO+UV+UF+Mineralizer",
         softenerAdvice: "Whole-house 1000L Water Softener recommended for bathrooms.",
       };
     }
     return {
       status: "Very High / Brackish TDS",
       badgeClass: "bg-rose-100 text-rose-800",
-      recommendation: "Pari Copper Alkaline RO+ with heavy-duty membrane & AMC",
+      recommendation: "Shiv Swami Copper Alkaline RO+ with heavy-duty membrane & AMC",
       softenerAdvice: "Auto-Softener 2500L + pre-treatment recommended.",
     };
   };

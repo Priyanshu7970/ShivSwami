@@ -59,7 +59,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               <Mail className="mt-0.5 h-5 w-5 text-sky-600" />
               <div>
                 <div className="font-semibold text-slate-900">Email</div>
-                <div>support@pariropurifier.in</div>
+                <div>support@shivswamiropurifier.in</div>
               </div>
             </div>
             <div className="flex items-start gap-3">

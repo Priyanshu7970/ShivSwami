@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Menu, X, PhoneCall } from "lucide-react";
 import { NAV_LINKS } from "../data";
-import { PariLogo } from "./PariLogo";
+import { ShivSwamiLogo } from "./ShivSwamiLogo";
 
 interface NavbarProps {
   onBookService: () => void;
@@ -14,7 +14,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onBookService }) => {
     <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="#home" aria-label="Pari RO Purifier Home">
-          <PariLogo className="h-10 w-10" />
+          <ShivSwamiLogo className="h-10 w-10" />
         </a>
 
         <nav className="hidden items-center gap-7 md:flex">

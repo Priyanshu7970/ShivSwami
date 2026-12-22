@@ -11,8 +11,8 @@ export const NAV_LINKS: NavLink[] = [
 
 export const PRODUCTS: Product[] = [
   {
-    id: "pari-aqua-pro",
-    name: "Pari Aqua Pro 12L RO+UV+UF",
+    id: "shivswami-aqua-pro",
+    name: "Shiv Swami Aqua Pro 12L RO+UV+UF",
     category: "RO Purifiers",
     price: 12999,
     originalPrice: 16500,
@@ -28,8 +28,8 @@ export const PRODUCTS: Product[] = [
     badge: "Bestseller",
   },
   {
-    id: "pari-copper-alkaline",
-    name: "Pari Copper Alkaline RO+",
+    id: "shiv-swami-copper-alkaline",
+    name: "Shiv Swami Copper Alkaline RO+",
     category: "RO Purifiers",
     price: 15499,
     originalPrice: 19999,
@@ -45,8 +45,8 @@ export const PRODUCTS: Product[] = [
     badge: "Premium",
   },
   {
-    id: "pari-soft-1000",
-    name: "Pari Whole House Softener 1000L",
+    id: "shiv-swami-soft-1000",
+    name: "Shiv Swami Whole House Softener 1000L",
     category: "Water Softeners",
     price: 18999,
     originalPrice: 24000,
@@ -62,8 +62,8 @@ export const PRODUCTS: Product[] = [
     badge: "Popular",
   },
   {
-    id: "pari-soft-auto",
-    name: "Pari Auto-Softener 2500L",
+    id: "shiv-swami-soft-auto",
+    name: "Shiv Swami Auto-Softener 2500L",
     category: "Water Softeners",
     price: 34999,
     originalPrice: 42000,
@@ -78,8 +78,8 @@ export const PRODUCTS: Product[] = [
     ],
   },
   {
-    id: "pari-commercial-50",
-    name: "Pari Commercial 50 LPH RO Plant",
+    id: "shiv-swami-commercial-50",
+    name: "Shiv Swami Commercial 50 LPH RO Plant",
     category: "Commercial",
     price: 38500,
     originalPrice: 46000,
@@ -94,8 +94,8 @@ export const PRODUCTS: Product[] = [
     ],
   },
   {
-    id: "pari-commercial-100",
-    name: "Pari Industrial 100 LPH RO System",
+    id: "shiv-swami-commercial-100",
+    name: "Shiv Swami Industrial 100 LPH RO System",
     category: "Commercial",
     price: 68000,
     originalPrice: 82000,
@@ -166,7 +166,7 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     service: "RO Installation",
     comment:
-      "Got the Pari Aqua Pro installed at home. The technician checked our borewell TDS, calibrated the mineralizer properly, and finished neatly within an hour.",
+      "Got the Shiv Swami Aqua Pro installed at home. The technician checked our borewell TDS, calibrated the mineralizer properly, and finished neatly within an hour.",
   },
   {
     id: "t2",

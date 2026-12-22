@@ -1,15 +1,17 @@
 import React from "react";
 import { ShieldCheck, Wrench, Droplets, ArrowRight, Clock } from "lucide-react";
+ 
 
 interface HeroSectionProps {
   onBookService: () => void;
-}
+} 
 
 export const HeroSection: React.FC<HeroSectionProps> = ({ onBookService }) => {
   return (
     <section
+
       id="home"
-      className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-sky-950 to-slate-900 py-16 text-white sm:py-24"
+      className="relative overflow-hidden bg-linear-to-br from-slate-950 via-sky-950 to-slate-900 py-16 text-white sm:py-24"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         <div className="lg:col-span-7">
@@ -24,7 +26,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookService }) => {
           </h1>
 
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-            Pari RO Purifier supplies mineral-balanced RO systems, commercial plants,
+            Shiv Swami RO Purifier supplies mineral-balanced RO systems, commercial plants,
             whole-house water softeners, and genuine doorstep repair &amp; AMC support.
           </p>
 
